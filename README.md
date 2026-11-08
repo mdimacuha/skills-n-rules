@@ -36,6 +36,12 @@ skills-n-rules/
   [mattpocock/skills prototype](https://www.skills.sh/mattpocock/skills/prototype)).
 - `design-prototype` — three designs for one screen: Faithful (to your
   design/Figma/Banani), Divergent (context-driven rethink), Wild (bold).
+- `lighthouse-audit` — runs pinned Lighthouse (mobile + desktop) on an
+  isolated production build, diagnoses every lost point (JS-gated LCP,
+  mid-animation contrast, CLS), fixes at the source and re-runs to target.
+- `payload-setup` — adds Payload CMS v3 inside a Next.js App Router app:
+  route groups, collections with drafts, Postgres (local Supabase/Docker),
+  production migrations, storage, Markdown seed and a data-access layer.
 
 **Rules** (`src/rules/`)
 - `skill-authoring.md` — 100-150 lines, generalized, structure
